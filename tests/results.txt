@@ -1,0 +1,55 @@
+PASS: Menu and all 52 local PNG assets load
+PASS: Keyboard navigation opens How to Play
+PASS: Settings controls update and save values
+PASS: Web Audio gain controls and mute
+PASS: Credits opens
+PASS: Start opens story
+PASS: Story begins gameplay
+PASS: Real keyboard movement
+PASS: Real keyboard jump
+PASS: Pause freezes simulation
+PASS: Pause settings returns to pause
+PASS: Stomp, bounce, single award
+PASS: Side collision, invulnerability, no repeated loss
+PASS: Thorned Oni cannot be stomped: damage, no kill, no points
+PASS: Thorn side contact and temporary invulnerability
+PASS: Late variant placement preserves ordinary Oni and early enemies
+PASS: Thorn patrols leave safe landing room before spikes and gaps
+PASS: Seal scoring and no duplicates
+PASS: Checkpoint and pit respawn preserve score and seals
+PASS: Three-heart game over and restart
+PASS: Moving and fading platforms update
+PASS: Shrine refuses entry without six seals
+BIDIRECTIONAL CLIMBS: [{"route": 2, "side": -1, "ok": true, "ticks": 170, "landed": 2, "seals": 1, "feet": 253, "x": 5747.187499999983}, {"route": 2, "side": 1, "ok": true, "ticks": 170, "landed": 2, "seals": 1, "feet": 253, "x": 5739.812500000017}, {"route": 4, "side": -1, "ok": true, "ticks": 243, "landed": 3, "seals": 1, "feet": 200, "x": 10647.065972222272}, {"route": 4, "side": 1, "ok": true, "ticks": 243, "landed": 3, "seals": 1, "feet": 200, "x": 10641.322916666626}, {"route": 5, "side": -1, "ok": true, "ticks": 242, "landed": 3, "seals": 1, "feet": 197, "x": 14546.576388888929}, {"route": 5, "side": 1, "ok": true, "ticks": 242, "landed": 3, "seals": 1, "feet": 197, "x": 14538.961805555506}]
+PASS: All three raised seal routes climbable from both directions without damage
+PASS: Mystery block underside opens once and rewards collectible droplets
+PASS: Cracked ink block shatters and releases Golden Ink only once
+PASS: Guardian pickup from a block absorbs exactly one hit
+PASS: Guardian absorbs a pit hit while still respawning at checkpoint
+PASS: Wind Spirit changes speed and jump height; expires after 12 simulation seconds
+PASS: Golden Ink doubles only droplets and its 15s timer freezes while paused
+PASS: Spirit Dash unlocks in Area 2 and is single-use per airtime
+PASS: Spirit Dash does not grant damage immunity
+SKYBRIDGE DASH ROUTES: [{"dir": 1, "ok": true, "x": 6398.87499999998, "feet": 253, "ticks": 78, "secret": 1, "distance": 211.87499999999181}, {"dir": -1, "ok": true, "x": 6078.12500000002, "feet": 253, "ticks": 78, "secret": 1, "distance": 211.87499999999181}]
+PASS: 210px high Skybridge gap crossable with Spirit Dash in both directions
+MUSHROOM ROUTES: [{"name": "Lantern Canopy", "ok": true, "minFeet": 93.58333333333317, "x": 2057.451388888882, "feet": 151, "ticks": 181}, {"name": "Moon Lantern Sanctuary", "ok": true, "minFeet": 96.58333333333312, "x": 14884.604166666715, "feet": 158, "ticks": 184}]
+PASS: Both mushroom sanctuaries accessible from ground by jump and bounce
+SWITCH ROUTE: {"ok": true, "initial": true, "active": true, "found": true, "ticks": 231, "steps": 3, "health": 3, "time": 12.083333333333442}
+PASS: Switch stairs lead from ground to Inkbound Vault with no damage
+PASS: Switch timeout and reactivation, secret discovery counted only once
+PASS: All six enemy types present; restored Lost Spirit floats and awards 150
+PASS: Ink Hopper leaps, remains within its patrol, and awards 175 for a stomp
+CURSED LANTERN: {"ok": true, "warned": true, "direction": true, "moved": true, "hit": true}
+PASS: Cursed Lantern telegraphs, aims and fires a slow damaging projectile
+PASS: Cursed Lantern stomp awards 225 once
+PASS: Restart clears new mechanics; checkpoint respawn preserves consumed blocks and secret state
+SKYBRIDGE STAIR ACCESS: [{"x": 5955, "ok": true, "ticks": 170, "steps": 2}, {"x": 6550, "ok": true, "ticks": 173, "steps": 2}]
+PASS: Skybridge takeoff and landing ledges accessible by steps from ground on both sides
+PASS: Progress is monotonic and restart resets it; camera look-ahead tracks forward movement
+FULL ROUTE: {"screen": "victory", "x": 15700, "seals": 6, "score": 6290, "hp": 3, "time": 88.89166666668348, "areas": [0, 1, 2, 3], "tries": 3, "climbs": [2, 4, 5], "events": [{"time": 16.183333333333056, "x": 2403.5, "y": 336, "health": 2, "guard": false, "cp": 2420, "toast": "One heart lost  /  Returned to the spirit lantern"}, {"time": 17.233333333332997, "x": 2608.541666666684, "y": 336, "health": 3, "guard": false, "cp": 2420, "toast": "A little heart restored"}, {"time": 28.216666666665706, "x": 4860.125000000014, "y": 332.5722222222222, "health": 2, "guard": false, "cp": 4110, "toast": "Watch out!  /  Temporary protection"}, {"time": 36.99166666666521, "x": 6641.527777777557, "y": 305.1833333333334, "health": 3, "guard": false, "cp": 6420, "toast": "A little heart restored"}, {"time": 52.72499999999765, "x": 9483.5, "y": 336, "health": 2, "guard": false, "cp": 9500, "toast": "One heart lost  /  Returned to the spirit lantern"}, {"time": 53.99999999999758, "x": 9734.666666666753, "y": 305.1833333333334, "health": 3, "guard": false, "cp": 9500, "toast": "A little heart restored"}, {"time": 69.45000000000134, "x": 12932.927083334358, "y": 270.34999999999985, "health": 2, "guard": false, "cp": 12110, "toast": "Watch out!  /  Temporary protection"}, {"time": 73.57500000000462, "x": 13744.850694445724, "y": 305.1833333333334, "health": 3, "guard": false, "cp": 12110, "toast": "A little heart restored"}, {"time": 80.61666666667689, "x": 13783.5, "y": 336, "health": 2, "guard": false, "cp": 13800, "toast": "One heart lost  /  Returned to the spirit lantern"}, {"time": 83.94166666667954, "x": 14608.750000000173, "y": 336, "health": 3, "guard": false, "cp": 13800, "toast": "A little heart restored"}], "dashes": 15}
+PASS: End-to-end continuous route using only movement/jump/dash input
+PASS: All six actual seals and victory, best score
+PASS: Purification scene freezes the run and awards completion exactly once
+PASS: Keyboard skip from purification opens victory screen
+PASS: No uncaught JavaScript exceptions in harness
+RESULT 47 checks passed; route result above

@@ -1,0 +1,5 @@
+127.0.0.1 - - [04/Dec/2026 02:51:45] "GET /index.html HTTP/1.1" 200 -
+HTTP server response: 200
+BLOCKED localhost Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:35409/index.html
+BLOCKED file Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/inkbreak_v12/INKBREAK/index.html
+BLOCKED intercepted origin Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://inkbreak.test/index.html
